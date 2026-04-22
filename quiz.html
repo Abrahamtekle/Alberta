@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alberta Knowledge Quiz</title>
+<link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+
+<div class="quiz-page">
+
+  <!-- HEADER -->
+  <div class="quiz-header">
+    <div class="quiz-logo">🏔️</div>
+    <h1 class="quiz-title">Alberta Quiz</h1>
+    <p class="quiz-subtitle">Test your knowledge about the Wild Rose Province</p>
+  </div>
+
+  <!-- PROGRESS BAR -->
+  <div class="progress-wrap">
+    <div class="progress-bar" id="progress-bar"></div>
+  </div>
+  <div class="progress-label" id="progress-label">Question 1 of 10</div>
+
+  <!-- SCORE -->
+  <div class="score-box" id="score-box">Score: <span id="score-count">0</span> / 10</div>
+
+  <!-- QUIZ CARD -->
+  <div class="quiz-card" id="quiz-card">
+
+    <!-- QUESTION -->
+    <div class="question-number" id="question-number">Q1</div>
+    <div class="question-text" id="question-text">Loading...</div>
+
+    <!-- CHOICES -->
+    <div class="choices-grid" id="choices-grid"></div>
+
+    <!-- EXPLANATION -->
+    <div class="explanation-box" id="explanation-box" style="display:none;"></div>
+
+    <!-- NEXT BUTTON -->
+    <button class="next-btn" id="next-btn" style="display:none;" onclick="nextQuestion()">
+      Next Question →
+    </button>
+
+  </div>
+
+  <!-- RESULTS SCREEN -->
+  <div class="results-card" id="results-card" style="display:none;">
+    <div class="results-emoji" id="results-emoji">🏆</div>
+    <h2 class="results-title">Quiz Complete!</h2>
+    <div class="results-score" id="results-score">0 / 10</div>
+    <div class="results-message" id="results-message"></div>
+    <div class="results-breakdown" id="results-breakdown"></div>
+    <button class="restart-btn" onclick="restartQuiz()">🔄 Try Again</button>
+    <button class="save-btn" onclick="saveResults()">💾 Save Results (JSON)</button>
+  </div>
+
+</div>
+
+<script src="quiz.js"></script>
+</body>
+</html>
